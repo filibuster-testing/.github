@@ -1,7 +1,3 @@
-<p align="center">
-  <a href="https://filibuster.cloud"><img src="https://filibuster.cloud/assets/filibuster-pixel-concept.png" width="108" alt="Filibuster pixel logo"></a>
-</p>
-
 <h1 align="center">Filibuster</h1>
 <p align="center"><strong>Your agentic application-level reliability engineer.</strong></p>
 
